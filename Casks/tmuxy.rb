@@ -1,6 +1,6 @@
 cask "tmuxy" do
-  version "0.1.11"
-  sha256 "bd988ba898589f09d884661270e0cc44b945c0da7cbf719e6c3e809478a09fd5"
+  version "0.1.13"
+  sha256 "623d4296761b6319dc09b0e83e5da9732968971ab599dd9bbd3dc87c95016870"
 
   url "https://github.com/flplima/tmuxy/releases/download/v#{version}/tmuxy_#{version}_universal.dmg"
   name "tmuxy"
