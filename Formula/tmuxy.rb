@@ -1,19 +1,19 @@
 class Tmuxy < Formula
   desc "Web-based tmux interface"
   homepage "https://github.com/flplima/tmuxy"
-  version "0.1.14"
+  version "0.1.15"
 
   depends_on :linux
   depends_on "tmux"
 
   on_arm do
     url "https://github.com/flplima/tmuxy/releases/download/v#{version}/tmuxy_#{version}_aarch64.AppImage"
-    sha256 "f8906a8d88a8a1088e984afbd52db0ba4565799496b32bc4971d71376abe46ea"
+    sha256 "d06cd820adeb1070f78c52c894a536d68c759dc63f8add9f04a89786e4c660db"
   end
 
   on_intel do
     url "https://github.com/flplima/tmuxy/releases/download/v#{version}/tmuxy_#{version}_amd64.AppImage"
-    sha256 "40d8d4ceb85eadda891901c66edf6561cb731439c41a49256edda2f582601ccb"
+    sha256 "1a54f2873b2375c4458c508e7edd7e6a62b066bdc7da9752aad56240fc1351b9"
   end
 
   def install
